@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EP.01 — La Faim du Génie · Blue Lock Overtime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════
+       NAVIGATION
+  ═══════════════════════════ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-main">BLUE LOCK</span>
+      <span class="brand-sub">Overtime · Webtoon Fan</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="episode01.html" class="active"><span class="ep-num">EP.01</span> La Faim du Génie</a></li>
+      <li><a href="episode02.html"><span class="ep-num">EP.02</span> Aérodynamique</a></li>
+      <li><a href="episode03.html"><span class="ep-num">EP.03</span> Cache-Cache</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════
+       CONTENU ÉPISODE
+  ═══════════════════════════ -->
+  <main>
+
+    <div class="ep-header">
+      <span class="ep-tag">Épisode 01 · Overtime</span>
+      <h1 class="ep-title">La Faim du Génie</h1>
+      <p class="ep-story-title">Une histoire d'Isagi Yoichi — et d'une faim de génie</p>
+      <div class="hero-divider"></div>
+      <p class="ep-synopsis">
+        Minuit passé. Les couloirs du Blue Lock sont silencieux. Isagi pensait être seul.
+        Il avait tort.
+      </p>
+    </div>
+
+    <div class="ep-content">
+
+      <!-- Grille 2 colonnes × 3 lignes -->
+      <div class="grid-2col-3row">
+
+        <div class="panel">
+          <img src="scene1.jpg" alt="Les couloirs du Bluelock la nuit" />
+          </div>
+
+
+        <div class="panel">
+            <img src="scene2.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene3.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene4.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene5.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene6.jpg" alt="..." />
+        </div>
+
+      </div>
+
+      <!-- Overtime Banner -->
+      <div class="overtime-banner">
+        <p class="overtime-label">✦ Overtime — Fin de l'épisode 01 ✦</p>
+        <p class="overtime-title">La Faim du Génie</p>
+        <p class="overtime-text">
+          Le lendemain matin, Isagi remarquera que Bachira a posé discrètement un sachet
+          de chips sur son bureau. Sel &amp; vinaigre. Il ne dira rien. Bachira non plus.
+          C'est comme ça que les amitiés naissent au Blue Lock — pas sur le terrain.
+          Dans un couloir sombre, à minuit, les doigts pleins de miettes.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Navigation prev/next -->
+    <div class="ep-nav-bottom">
+      <a href="index.html" class="ep-nav-btn">← Retour à l'accueil</a>
+      <a href="episode02.html" class="ep-nav-btn">Épisode 02 →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <span>BLUE LOCK © Muneyuki Kaneshiro · Yusuke Nomura</span> — Fan Webtoon non officiel · Overtime Project
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLUE LOCK — Overtime Webtoon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════
+       NAVIGATION
+  ═══════════════════════════ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-main">BLUE LOCK</span>
+      <span class="brand-sub">Overtime · Webtoon Fan</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="episode01.html"><span class="ep-num">EP.01</span> La Faim du Génie</a></li>
+      <li><a href="episode02.html"><span class="ep-num">EP.02</span> Aérodynamique</a></li>
+      <li><a href="episode03.html"><span class="ep-num">EP.03</span> Cache-Cache</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════
+       HERO
+  ═══════════════════════════ -->
+  <main>
+    <section class="home-hero">
+      <div class="hero-badge">Webtoon Fan · Blue Lock Universe</div>
+
+      <h1 class="hero-title">BLUE LOCK</h1>
+      <p class="hero-subtitle">— Overtime —</p>
+
+      <div class="hero-divider"></div>
+
+      <p class="hero-desc">
+        Après chaque épisode, la sirène retentit. Les matchs s'arrêtent, les masques tombent.<br>
+        Bienvenue dans l'<strong>Overtime</strong> — ces instants volés où les ego les plus aiguisés du Japon
+        redeviennent, l'espace d'un couloir, d'une cuisine ou d'un dortoir plongé dans le noir,
+        de simples adolescents. <strong>Trois histoires. Trois vérités.</strong><br>
+        Le Blue Lock ne dort jamais vraiment.
+      </p>
+    </section>
+
+    <!-- ── Cards épisodes ── -->
+    <div class="episodes-grid">
+
+      <a class="ep-card" href="episode01.html">
+        <div class="ep-card-thumb">
+          <div class="thumb-placeholder">🌙</div>
+        </div>
+        <div class="ep-card-body">
+          <p class="ep-card-number">Épisode 01</p>
+          <h3 class="ep-card-title">La Faim du Génie</h3>
+          <p class="ep-card-desc">
+            Isagi Yoichi, le stratège redouté de Blue Lock, cache un secret honteux :
+            il ne peut pas dormir sans grignoter. Une nuit, il se fait surprendre…
+          </p>
+          <span class="ep-card-link">Lire l'épisode</span>
+        </div>
+      </a>
+
+      <a class="ep-card" href="episode02.html">
+        <div class="ep-card-thumb">
+          <div class="thumb-placeholder">💨</div>
+        </div>
+        <div class="ep-card-body">
+          <p class="ep-card-number">Épisode 02</p>
+          <h3 class="ep-card-title">Aérodynamique</h3>
+          <p class="ep-card-desc">
+            Chigiri est convaincu que sa chevelure est un handicap aérodynamique.
+            Nagi, lui, est convaincu que tout est un handicap. Débat de haut vol.
+          </p>
+          <span class="ep-card-link">Lire l'épisode</span>
+        </div>
+      </a>
+
+      <a class="ep-card" href="episode03.html">
+        <div class="ep-card-thumb">
+          <div class="thumb-placeholder">🔦</div>
+        </div>
+        <div class="ep-card-body">
+          <p class="ep-card-number">Épisode 03</p>
+          <h3 class="ep-card-title">Cache-Cache au Dortoir</h3>
+          <p class="ep-card-desc">
+            Il est 2h du matin. Bachira vient de réveiller tout l'étage avec une seule idée
+            en tête : une partie de cache-cache. Personne ne dit non à Bachira.
+          </p>
+          <span class="ep-card-link">Lire l'épisode</span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    <span>BLUE LOCK © Muneyuki Kaneshiro · Yusuke Nomura</span> — Fan Webtoon non officiel · Overtime Project
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>

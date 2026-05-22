@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EP.02 — Aérodynamique · Blue Lock Overtime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════
+       NAVIGATION
+  ═══════════════════════════ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-main">BLUE LOCK</span>
+      <span class="brand-sub">Overtime · Webtoon Fan</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="episode01.html"><span class="ep-num">EP.01</span> La Faim du Génie</a></li>
+      <li><a href="episode02.html" class="active"><span class="ep-num">EP.02</span> Aérodynamique</a></li>
+      <li><a href="episode03.html"><span class="ep-num">EP.03</span> Cache-Cache</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════
+       CONTENU ÉPISODE
+  ═══════════════════════════ -->
+  <main>
+
+    <div class="ep-header">
+      <span class="ep-tag">Épisode 02 · Overtime</span>
+      <h1 class="ep-title">Aérodynamique</h1>
+      <p class="ep-story-title">Une histoire de Chigiri Hyoma &amp; Nagi Seishiro — et d'une thèse absurde</p>
+      <div class="hero-divider"></div>
+      <p class="ep-synopsis">
+        Chigiri est le joueur le plus rapide du Blue Lock. Il le sait. Ce qu'il sait aussi,
+        c'est que ses cheveux lui coûtent 0,3 secondes par sprint. Il a les chiffres. Nagi, lui, dort.
+      </p>
+    </div>
+
+    <div class="ep-content">
+
+      <!-- Grille 3 colonnes × 2 lignes -->
+      <div class="grid-3col-2row">
+
+        <div class="panel">
+         <img src="scene7.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene8.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene9.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene10.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene11.jpg" alt="..." />
+        </div>
+
+        <div class="panel">
+          <img src="scene12.jpg" alt="..." />
+        </div>
+
+      </div>
+
+      <!-- Overtime Banner -->
+      <div class="overtime-banner">
+        <p class="overtime-label">✦ Overtime — Fin de l'épisode 02 ✦</p>
+        <p class="overtime-title">Aérodynamique</p>
+        <p class="overtime-text">
+          Le carnet de Chigiri sera retrouvé par Isagi trois semaines plus tard.
+          Il le lira en entier. Il ne dira rien non plus. Au Blue Lock, certaines dignités
+          se préservent en silence.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Navigation prev/next -->
+    <div class="ep-nav-bottom">
+      <a href="episode01.html" class="ep-nav-btn">← Épisode 01</a>
+      <a href="episode03.html" class="ep-nav-btn">Épisode 03 →</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <span>BLUE LOCK © Muneyuki Kaneshiro · Yusuke Nomura</span> — Fan Webtoon non officiel · Overtime Project
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
